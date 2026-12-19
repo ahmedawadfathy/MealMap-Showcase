@@ -17,7 +17,7 @@
   <img alt="Railway" src="https://img.shields.io/badge/Railway-0B4036?style=flat-square&amp;logo=railway&amp;logoColor=white">
 </p>
 
-MealMap helps households plan a week of meals around Egyptian food. Choose from **398 recipes**, adjust quantities for the people eating, and get a shopping list that accounts for what you already have at home. The app works in English and right-to-left Arabic.
+MealMap helps households plan a week of meals around Egyptian food. Choose from **398 recipes**, adjust quantities for the people eating, and get a shopping list that accounts for what you already have at home. The app opens in English. Use the globe button to switch to right-to-left Arabic at any point, even while cooking.
 
 ## Start with a recipe
 
@@ -63,7 +63,7 @@ The React app and FastAPI service share one origin on Railway. SQLite stores the
 | [API reference](docs/api.md) | The app's 70 API operations, access rules and example responses |
 | [Test results](docs/testing.md) | What we tested locally, what we checked online and where coverage stops |
 
-**Verification** &nbsp; 74 Python tests passed · 4 JavaScript tests passed · 11 browser runs passed · Production build passed
+**Verification** &nbsp; 74 Python tests passed · 4 JavaScript tests passed · 14 browser runs passed · Production build passed
 
 ## Team
 

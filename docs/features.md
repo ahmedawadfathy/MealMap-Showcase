@@ -4,7 +4,9 @@
 
 ## 1. Find a recipe
 
-Anyone can [browse the catalog](https://mealmap-production-e78a907c.up.railway.app/recipes) without signing in. Search by a dish or ingredient, narrow the results using filters, then compare cooking time, calories and protein per serving. Switch languages on the same dish to see the [Arabic layout](../screenshots/02-egyptian-recipe-ar.jpg).
+Anyone can [browse the catalog](https://mealmap-production-e78a907c.up.railway.app/recipes) without signing in. Search by a dish or ingredient, narrow the results using filters, then compare cooking time, calories and protein per serving.
+
+**Switch languages without losing your place.** MealMap starts in English. Select the globe button to use the [Arabic layout](../screenshots/02-egyptian-recipe-ar.jpg), then select **English** to switch back. The button stays visible as you scroll, including inside weekly reviews, swaps, quick logging and cooking mode. Changing languages keeps your entries and timer. The browser remembers your choice unless local storage is blocked.
 
 The catalog had **398 recipes** at verification. The [gym collection](https://mealmap-production-e78a907c.up.railway.app/gym) groups 156 of them into 13 families. A single baked oats card, for example, opens a choice of bases and toppings. Changing the combination updates the photo, ingredient weights, estimated nutrients and URL together. A friend can open the shared link directly on the selected variation.
 

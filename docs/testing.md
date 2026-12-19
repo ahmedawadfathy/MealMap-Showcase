@@ -2,14 +2,14 @@
 
 # Test results
 
-**19 December 2026** · The automated suites ran locally against an isolated database and test accounts. The online checks used public pages and read-only requests. This report records a single verification run.
+**19 December 2026** · We built a fresh checkout using the locked frontend dependencies and ran the automated suites locally with isolated data and test accounts. We also checked the public site without signing in.
 
 | Check | Result | Scope |
 | --- | ---: | --- |
 | Python | **74 / 74** | Unit and integration tests across ten modules |
 | JavaScript | **4 / 4** | Serving calculations, incomplete nutrient data, filtering and ranking |
-| Browser | **11 / 11** | Four browser suites across English and Arabic layouts |
-| Production build | **Passed** | React and Vite compiled 2,250 modules |
+| Browser | **14 / 14** | Five browser suites across English and Arabic layouts |
+| Production build | **Passed** | The JavaScript and CSS files matched the live deployment byte for byte. |
 
 The build reported two non-blocking warnings about `use client` directives in Lucide React. The compiled application was used for browser testing.
 
@@ -33,13 +33,14 @@ The Python suite includes earlier repository and model tests alongside the web a
 
 ## Browser coverage
 
-One run means one suite in one language at one viewport width. These are browser viewport tests, with widths in CSS pixels.
+Each run covers one suite at one viewport width and starting configuration. Widths are in CSS pixels.
 
 | Suite | Configurations | What passed |
 | --- | --- | --- |
 | Recipe links | Arabic 375, English 1280 | Public recipe pages, gym filters, variations, photos, weight changes, calorie updates, copying links, navigation and sign-in prompts |
 | Meal planning | Arabic 375, English 1280 | Personal suggestions, filters, adding to a slot, custom batch weights, repeated-date rejection and planning across two weeks |
-| Daily workflow | Arabic 375, English 1360 and 320 | Plan preview, swaps with missing prices, quick logging, shared shopping text, portions, timers and cooking steps |
+| Daily workflow | Arabic 375, English 1360 and 320 | Plan previews, swaps, quick logging, shopping, timers and language switching within dialogs |
+| Language selection | Fresh browser 1280, previous default 320, blocked storage 375 | English on first visit, both text directions, scroll access, unchanged form entries and saved choices when storage is available |
 | Application walkthrough | Arabic 375 and 768, English 1360 and 320 | Account and profile flows, recovery, layout checks, support tickets and administrator views using synthetic records |
 
 ## A cross-check from plan to CSV
@@ -58,7 +59,9 @@ We ran the [tomato example](api.md#the-tomato-example) through the API with a te
 ## Live site checks
 
 - The [home page](https://mealmap-production-e78a907c.up.railway.app/), [catalog](https://mealmap-production-e78a907c.up.railway.app/recipes), [gym collection](https://mealmap-production-e78a907c.up.railway.app/gym) and linked recipe pages returned HTTP 200.
-- The [health check](https://mealmap-production-e78a907c.up.railway.app/api/health) reported success. The catalog returned 398 recipes and 51 ingredient entries. The 156 gym variations referenced 156 distinct photos.
+- The [health check](https://mealmap-production-e78a907c.up.railway.app/api/health) reported success. All 398 recipes, including 156 gym variations, matched the fresh build. Ingredient labels and nutrient records also matched.
+- All 398 dish photos loaded, decoded successfully and matched the corresponding files in the project. Each photo had distinct file contents.
+- The site opened in English with an Arabic browser locale. Switching to Arabic and back worked on the welcome page, public recipe pages and in cooking mode.
 - Google sign-in configuration was present. A fresh Google sign-in and delivery of external notifications were outside this review.
 - Email verification and email recovery were disabled at the time of the check. The application also supports a recovery key.
 
