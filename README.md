@@ -1,29 +1,79 @@
-# MealMap
+[![MealMap — A week of meals. One shopping list. Plan, shop and cook in English or Arabic.](media/mealmap.jpg)](https://mealmap-production-e78a907c.up.railway.app/recipes)
 
-MealMap is a bilingual meal planner built by a six-person team around a familiar question in Egyptian kitchens: what should we cook this week, and what do we need to buy?
+<p align="center">
+  <a href="https://mealmap-production-e78a907c.up.railway.app/"><strong>Open&nbsp;MealMap</strong></a> &nbsp; · &nbsp;
+  <a href="https://mealmap-production-e78a907c.up.railway.app/recipes">Recipes</a> &nbsp; · &nbsp;
+  <a href="https://mealmap-production-e78a907c.up.railway.app/gym">Gym&nbsp;recipes</a> &nbsp; · &nbsp;
+  <a href="media/mealmap-tour.pdf">PDF&nbsp;tour</a>
+</p>
 
-[**Browse the recipes**](https://mealmap-production-e78a907c.up.railway.app/recipes) · [**Try lemon ful medames**](https://mealmap-production-e78a907c.up.railway.app/recipes/ful) · [**Open the weekly planner**](https://mealmap-production-e78a907c.up.railway.app/)
+<p align="center">
+  <img alt="React" src="https://img.shields.io/badge/React-0B4036?style=flat-square&amp;logo=react&amp;logoColor=white">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-0B4036?style=flat-square&amp;logo=vite&amp;logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-0B4036?style=flat-square&amp;logo=python&amp;logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0B4036?style=flat-square&amp;logo=fastapi&amp;logoColor=white">
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-0B4036?style=flat-square&amp;logo=sqlite&amp;logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-0B4036?style=flat-square&amp;logo=docker&amp;logoColor=white">
+  <img alt="Railway" src="https://img.shields.io/badge/Railway-0B4036?style=flat-square&amp;logo=railway&amp;logoColor=white">
+</p>
 
-![MealMap, an Arabic and English meal planner, with lemon ful medames](screenshots/mealmap-cover.jpg)
+MealMap helps households plan a week of meals around Egyptian food. Choose from **398 recipes**, adjust quantities for the people eating, and get a shopping list that accounts for what you already have at home. The app works in English and right-to-left Arabic.
 
-## Try it in one minute
+## Start with a recipe
 
-1. Open the [gym collection](https://mealmap-production-e78a907c.up.railway.app/gym) and find **Baked oats**. Change the base or topping. The image, ingredients and nutrition values update with the selection.
-2. Open [lemon ful medames](https://mealmap-production-e78a907c.up.railway.app/recipes/ful). Change an ingredient weight and see the recipe totals update. Use the language switch to read the same recipe in Arabic.
-3. Sign in to plan meals across the week. Open **Shopping list** to see the combined ingredient quantities, check off items, or export a CSV.
+<a href="https://raw.githubusercontent.com/ahmedawadfathy/MealMap-Showcase/main/media/mealmap-demo.mp4"><img align="right" width="29%" src="media/mealmap-preview.gif" alt="Shakshuka demo showing a change from one serving to two and the cooking timer"></a>
 
-Recipe browsing and direct recipe links work before sign-in. Each saved recipe variation has its own shareable URL.
+**1. Cook for two.** No account needed. Open [shakshuka](https://mealmap-production-e78a907c.up.railway.app/recipes/shakshuka), change the number of people from one to two and watch the tomato quantity go from 150 g to 300 g. Open cooking mode to follow the steps with a timer.
 
-## Inside the app
+**2. Compare variations.** In the [gym collection](https://mealmap-production-e78a907c.up.railway.app/gym), choose baked oats and change a topping. Each of the **156 variations** across **13 recipe families** has its own photo, ingredient amounts, nutrition estimates and shareable link.
 
-| Browse recipes in English | Cook from the Arabic recipe | Shop from the plan |
-| --- | --- | --- |
-| [![English recipe collection with filters and dish photos](screenshots/01-recipe-catalog.jpg)](screenshots/01-recipe-catalog.jpg) | [![Arabic recipe page for lemon ful medames with ingredient weights and cooking steps](screenshots/02-egyptian-recipe-ar.jpg)](screenshots/02-egyptian-recipe-ar.jpg) | [![A sample shopping list split by grocery section, with quantities for each ingredient](screenshots/03-shopping-list.jpg)](screenshots/03-shopping-list.jpg) |
+**3. Build a week.** Sign in when you want to save a plan. Review the suggested dishes, swap one for a quicker option and check what you need to buy.
 
-The catalog contains **398 recipes**, including **156 gym recipes**. The shopping screenshot uses a sample household plan.
+[Watch or download the demo (14s MP4)](https://raw.githubusercontent.com/ahmedawadfathy/MealMap-Showcase/main/media/mealmap-demo.mp4) · [Explore the features](docs/features.md)
 
-## How it works
+<br clear="all">
 
-The **React** interface supports English and right-to-left Arabic. A **Python / FastAPI** backend reads recipe ingredients and serving weights, calculates estimated nutrition, and aggregates ingredients across the weekly plan. If the same ingredient appears in two recipes, its quantities are combined in the shopping list. **SQLite** stores accounts, plans and shopping data. The application runs on **Railway**.
+## A week in six screens
 
-This repository is the project's public showcase.
+<a href="media/tour/01-MealMap.jpg"><img src="media/tour/01-MealMap.jpg" width="32%" alt="MealMap product overview"></a>
+<a href="media/tour/02-Find-a-recipe.jpg"><img src="media/tour/02-Find-a-recipe.jpg" width="32%" alt="Find a recipe by name or ingredient"></a>
+<a href="media/tour/03-Adjust-portions.jpg"><img src="media/tour/03-Adjust-portions.jpg" width="32%" alt="Adjust the portions for your household"></a>
+<a href="media/tour/04-Plan-the-week.jpg"><img src="media/tour/04-Plan-the-week.jpg" width="32%" alt="Review the weekly plan"></a>
+<a href="media/tour/05-Shopping-list.jpg"><img src="media/tour/05-Shopping-list.jpg" width="32%" alt="Check the combined shopping list"></a>
+<a href="media/tour/06-Cook-with-a-timer.jpg"><img src="media/tour/06-Cook-with-a-timer.jpg" width="32%" alt="Follow one step at a time with a timer"></a>
+
+[Open the six-page tour (PDF)](media/mealmap-tour.pdf) or select any screen to see it at full size.
+
+## How much tomato should you buy?
+
+We tested a plan for two people with [shakshuka](https://mealmap-production-e78a907c.up.railway.app/recipes/shakshuka), [koshari](https://mealmap-production-e78a907c.up.railway.app/recipes/koshari) and [fattoush](https://mealmap-production-e78a907c.up.railway.app/recipes/fattoush). The three dishes need **300 g + 160 g + 200 g** of tomato. With **120 g** already in the pantry, MealMap puts **540 g** on the shopping list and in the CSV export.
+
+Logging half a serving in the personal diary leaves the household list unchanged. If the pantry runs out after you check off the tomato, the item reopens because the quantity you need has increased.
+
+[Follow this example through the API](docs/api.md#the-tomato-example)
+
+## Engineering
+
+The React app and FastAPI service share one origin on Railway. SQLite stores the plan, personal diary and pantry separately. That separation lets someone change what they ate without rewriting the household's grocery list.
+
+| Guide | What it covers |
+| --- | --- |
+| [System architecture](docs/architecture.md) | How a request moves from the browser to the planner and database |
+| [Database diagram](docs/data-model.md) | How recipes, ingredient quantities and weekly purchases fit together |
+| [API reference](docs/api.md) | The app's 70 API operations, access rules and example responses |
+| [Test results](docs/testing.md) | What we tested locally, what we checked online and where coverage stops |
+
+**Verification** &nbsp; 74 Python tests passed · 4 JavaScript tests passed · 11 browser runs passed · Production build passed
+
+## Team
+
+| Team member | Area |
+| --- | --- |
+| Ahmed Awad | Database design and SQL |
+| Ahmed Khalid | Data models and accounts |
+| Ahmed Abdelmoez | Meal planning rules and validation |
+| Ahmed Khalifa | Recipes and search |
+| Ahmed Samy | Weekly planning |
+| Ahmed Kamal | Shopping list and integration |
+
+This public repository contains the product tour, diagrams and technical documentation. The application source code is private.
